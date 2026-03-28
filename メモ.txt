@@ -1,0 +1,7 @@
+# DBツールを開く
+npx prisma studio
+
+# VSCodeでデバッグ
+npm run dev:debug
+VSCodeでデバッグの再生ボタンクリック
+ブレークポイントで止まるはず

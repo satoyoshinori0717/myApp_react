@@ -5,3 +5,32 @@ npx prisma studio
 npm run dev:debug
 VSCodeでデバッグの再生ボタンクリック
 ブレークポイントで止まるはず
+
+#githubへの初push
+git add .
+git commit -m 'xxxx'
+git branch -M main
+git remote set-url origin git@github.com:satoyoshinori0717/myApp_react.git
+git push origin main
+
+
+backend
+API起動
+./gradlew bootRun
+
+なんか様子が変な時はclean
+./gradlew clean build
+
+あってるはずなのにVSCode上でエラーが残る場合
+./gradlew build
+Java: Clean Java Language Server Workspace
+
+
+dockerのpostgresに入る
+docker exec -it sample-db psql -U user -d sample
+
+create table
+CREATE TABLE "user" (
+  id SERIAL PRIMARY KEY,
+  name TEXT NOT NULL
+);
